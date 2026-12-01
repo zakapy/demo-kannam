@@ -45,8 +45,8 @@
   /* ---------- сцена: блюдо + заголовок + значок ---------- */
   .stage{position:relative;flex:1 1 0;min-height:0;container-type:size}
   .dish{
-    --h:min(128cqw,175cqh);--rot:-78deg;
-    position:absolute;left:50%;top:62%;height:var(--h);width:auto;max-width:none;aspect-ratio:1580/1700;
+    --h:min(120cqw,112cqh);--rot:-12deg;
+    position:absolute;left:62%;top:63%;height:var(--h);width:auto;max-width:none;aspect-ratio:1580/1700;
     transform:translate(-50%,-50%) rotate(var(--rot)) translate(var(--px,0),var(--py,0));
     transition:transform .25s ease-out;
     -webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent 100%);
@@ -65,7 +65,7 @@
   h1 span:last-child{background:var(--accent);color:#fff;font-size:1.5em;margin-left:.15em;padding:.02em .16em 0}
 
   .badge{
-    position:absolute;right:1%;top:2%;z-index:2;
+    position:absolute;left:1%;bottom:3%;z-index:2;
     width:clamp(78px,15vh,140px);aspect-ratio:1;border-radius:50%;
     background:#fff;color:#0a0a0a;
     display:grid;place-items:center;
